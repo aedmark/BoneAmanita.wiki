@@ -76,11 +76,11 @@ The engine parses `clean_words` into nutritional categories:
 
 
 2. **Sugar (Solvents):** Adverbs and hedge words (*Basically, actually, just*). Causes **INSULIN_SPIKE**.
-* *Effect:* Dampens `arousal` metrics by 50% (`arousal * 0.5`), simulating a "Sugar Crash" where complex processing fails.
+    * *Effect:* Dampens `arousal` metrics by 50% (`arousal * 0.5`), simulating a "Sugar Crash" where complex processing fails.
 
 
 3. **Light (Photosynthesis):** Visionary words (*Sun, Glow, Prism*).
-* *Effect:* `LichenSymbiont` converts these directly into Stamina, bypassing the need for Protein. This allows survival in "High Drag" states if the imagery is vivid enough.
+    * *Effect:* `LichenSymbiont` converts these directly into Stamina, bypassing the need for Protein. This allows survival in "High Drag" states if the imagery is vivid enough.
 
 
 
@@ -103,16 +103,14 @@ The system calculates the "Mass" of every node in the graph based on edge densit
 
 * **Attractor:** A node with mass > 15.0.
 
-
 * **Filament Velocity:** If the user connects words that link two Attractors, friction is reduced.
 
 ### Orbital States
 
 1. **WATERSHED_FLOW:** Frictionless movement toward a Super-Node. Narrative Drag is multiplied by `0.1`.
 
-
 2. **LAGRANGE_POINT:** The user is suspended perfectly between two opposing massive ideas (e.g., "Love" vs. "Death").
-* *Effect:* **Voltage +10.0**, **Drag = 0.0**. The system grants "Cosmic Immunity" to style rules because the tension supports the structure.
+    * *Effect:* **Voltage +10.0**, **Drag = 0.0**. The system grants "Cosmic Immunity" to style rules because the tension supports the structure.
 
 3. **VOID_DRIFT:** The user is using jargon unconnected to the graph. Drag is increased (+3.0).
 
@@ -127,7 +125,6 @@ Memory is no longer a simple JSON list. It is a living graph managed by `Mycelia
 
 * **Limit:** `MAX_MEMORY_CAPACITY = 50` nodes.
 
-
 * **Logic:** When full, the system actively "cannibalizes" weak memories. It deletes nodes with the fewest edges (`count <= 5`) to make room for new growth. "Survival of the fittest idea".
 
 
@@ -137,8 +134,6 @@ Upon shutdown, the system serializes a `SporeCasing` containing the graph, learn
 
 * **Authority Calculation:** `(Health + Stamina) / 150.0`.
 * **Ingestion:** When a new session starts, it reads the previous Spore. If the *new* session tries to redefine a word (Mutation), the system compares the **Spore Authority** of the ancestor against the **Local Strength** of the current session.
-
-
 * *Result:* Weak sessions cannot overwrite the truths established by strong ancestors.
 
 
