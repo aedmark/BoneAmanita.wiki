@@ -6,17 +6,6 @@ This Wiki serves as the technical "Black Box" recording for the BoneAmanita 6.0 
 
 ---
 
-## 📚 Table of Contents
-
-1. [[Core Philosophy: The Metabolic Mirror](https://www.google.com/search?q=%231-core-philosophy-the-metabolic-mirror)](https://www.google.com/search?q=%231-core-philosophy-the-metabolic-mirror)
-2. [[The Sensory Layer: Empathetic Glass & Dual Process](https://www.google.com/search?q=%232-the-sensory-layer-empathetic-glass--dual-process)](https://www.google.com/search?q=%232-the-sensory-layer-empathetic-glass--dual-process)
-3. [[The Metabolic Engine: Energy Dynamics](https://www.google.com/search?q=%233-the-metabolic-engine-energy-dynamics)](https://www.google.com/search?q=%233-the-metabolic-engine-energy-dynamics)
-4. [[Cosmic Dynamics: Graph Theory & Attractors](https://www.google.com/search?q=%234-cosmic-dynamics-graph-theory--attractors)](https://www.google.com/search?q=%234-cosmic-dynamics-graph-theory--attractors)
-5. [[Persistence: Mycelial Network & Spore Authority](https://www.google.com/search?q=%235-persistence-mycelial-network--spore-authority)](https://www.google.com/search?q=%235-persistence-mycelial-network--spore-authority)
-6. [[Signal Processing: The Frequency Modulator](https://www.google.com/search?q=%236-signal-processing-the-frequency-modulator)](https://www.google.com/search?q=%236-signal-processing-the-frequency-modulator)
-
----
-
 ## 1. Core Philosophy: The Metabolic Mirror
 
 BoneAmanita 6.0 rejects the standard "Chatbot" paradigm (User Input  LLM Processing  Output). Instead, it implements a **Bio-Feedback Loop**. The system treats user input not as "commands" but as "nutrition".
