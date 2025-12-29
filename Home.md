@@ -15,19 +15,10 @@ BoneAmanita 6.0 rejects the standard "Chatbot" paradigm (User Input  LLM Process
 In previous versions, "Physics" (Voltage/Drag) were calculated variables. In v6.0, they are **biological states**.
 
 * **Health:** Structural Integrity. Damaged by Toxins and Exhaustion.
-
-
 * **Stamina:** Action Points. Consumed by metabolic processing and regenerated via "Photosynthesis".
-
-
-* 
-**Trauma:** Persistent damage vectors (`THERMAL`, `CRYO`, `SEPTIC`) that alter system behavior across sessions.
-
-
+* **Trauma:** Persistent damage vectors (`THERMAL`, `CRYO`, `SEPTIC`) that alter system behavior across sessions.
 
 The core execution loop is managed by the `LifecycleManager` class, which enforces a strict biological sequence:
-
-
 `Input`  `Gaze`  `Metabolize`  `React`  `Grow`  `Render`.
 
 ---
@@ -49,9 +40,7 @@ valence = 5.0 - (hesitation_markers * 2)
 
 ```
 
-
 High arousal triggers **STACCATO** output; high uncertainty triggers **GROUNDING**.
-
 
 
 ### System 2: The Mind (Cognitive Load)
@@ -66,16 +55,11 @@ High arousal triggers **STACCATO** output; high uncertainty triggers **GROUNDING
 
 To prevent "semantic drifting," the `TheSentinel` class enforces safety protocols derived from automotive Driver Monitoring Systems (DMS):
 
-* 
-**Microsleeps:** Detects looping concepts (>80% set similarity in short-term memory).
+* **Microsleeps:** Detects looping concepts (>80% set similarity in short-term memory).
 
-
-* 
-**Grey Goo:** Detects critical entropy failure (repetitive, low-information text).
-
+* **Grey Goo:** Detects critical entropy failure (repetitive, low-information text).
 
 * **Action:** Unlike a standard chatbot, the Sentinel has **Veto Power**. It will block a turn if the user is "asleep at the wheel".
-
 
 
 ---
@@ -92,16 +76,11 @@ The engine parses `clean_words` into nutritional categories:
 
 
 2. **Sugar (Solvents):** Adverbs and hedge words (*Basically, actually, just*). Causes **INSULIN_SPIKE**.
-* 
-*Effect:* Dampens `arousal` metrics by 50% (`arousal * 0.5`), simulating a "Sugar Crash" where complex processing fails.
-
-
+* *Effect:* Dampens `arousal` metrics by 50% (`arousal * 0.5`), simulating a "Sugar Crash" where complex processing fails.
 
 
 3. **Light (Photosynthesis):** Visionary words (*Sun, Glow, Prism*).
 * *Effect:* `LichenSymbiont` converts these directly into Stamina, bypassing the need for Protein. This allows survival in "High Drag" states if the imagery is vivid enough.
-
-
 
 
 
@@ -110,10 +89,7 @@ The engine parses `clean_words` into nutritional categories:
 The `LeyLineBattery` captures excess voltage from "Paradoxes" (High Arousal + High Mass).
 
 * **Isotopes:** When a Heavy Noun (*Stone*) meets an Aerobic Noun (*Cloud*) under high voltage, they fuse into an Isotope.
-* 
-**Discharge:** These Isotopes are stored and burned later when the system hits **STARVATION** (< 5 Stamina).
-
-
+* **Discharge:** These Isotopes are stored and burned later when the system hits **STARVATION** (< 5 Stamina).
 
 ---
 
@@ -125,8 +101,7 @@ In v6.0, the narrative space is topological. `CosmicDynamics` analyzes the `Myce
 
 The system calculates the "Mass" of every node in the graph based on edge density.
 
-* 
-**Attractor:** A node with mass > 15.0.
+* **Attractor:** A node with mass > 15.0.
 
 
 * **Filament Velocity:** If the user connects words that link two Attractors, friction is reduced.
@@ -139,11 +114,7 @@ The system calculates the "Mass" of every node in the graph based on edge densit
 2. **LAGRANGE_POINT:** The user is suspended perfectly between two opposing massive ideas (e.g., "Love" vs. "Death").
 * *Effect:* **Voltage +10.0**, **Drag = 0.0**. The system grants "Cosmic Immunity" to style rules because the tension supports the structure.
 
-
-
-
 3. **VOID_DRIFT:** The user is using jargon unconnected to the graph. Drag is increased (+3.0).
-
 
 
 ---
@@ -154,12 +125,10 @@ Memory is no longer a simple JSON list. It is a living graph managed by `Mycelia
 
 ### The Graph (Cannibalization)
 
-* 
-**Limit:** `MAX_MEMORY_CAPACITY = 50` nodes.
+* **Limit:** `MAX_MEMORY_CAPACITY = 50` nodes.
 
 
 * **Logic:** When full, the system actively "cannibalizes" weak memories. It deletes nodes with the fewest edges (`count <= 5`) to make room for new growth. "Survival of the fittest idea".
-
 
 
 ### Spore Authority (Genetics)
@@ -170,9 +139,7 @@ Upon shutdown, the system serializes a `SporeCasing` containing the graph, learn
 * **Ingestion:** When a new session starts, it reads the previous Spore. If the *new* session tries to redefine a word (Mutation), the system compares the **Spore Authority** of the ancestor against the **Local Strength** of the current session.
 
 
-* 
-*Result:* Weak sessions cannot overwrite the truths established by strong ancestors.
-
+* *Result:* Weak sessions cannot overwrite the truths established by strong ancestors.
 
 
 ### Trauma Vectors (Epigenetics)
@@ -180,7 +147,6 @@ Upon shutdown, the system serializes a `SporeCasing` containing the graph, learn
 Damage persists as a vector `[THERMAL, CRYO, SEPTIC, BARIC]`.
 
 * If a session dies of **Septic Shock** (Toxins), the next session inherits a **Septic Scar**, doubling the `TOXIN_WEIGHT` penalty. The system "learns" to fear what killed its parent.
-
 
 
 ---
@@ -211,8 +177,7 @@ The tuner executes a weighted bid for control:
 To prevent "Sycophancy" (AI agreeing with User endlessly), the `ValveSystem` monitors the friction of the conversation.
 
 * **Logic:** If `average_beta < 0.5` (Low Friction) and `voltage < 3.0` (Low Energy) for 4 turns...
-* 
-**Action:** **RUPTURE.** The system injects a chaotic, nonsensical, or aggressive prompt to break the loop.
+* **Action:** **RUPTURE.** The system injects a chaotic, nonsensical, or aggressive prompt to break the loop.
 
 
 
